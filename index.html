@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bayu Nur Angga | Web Developer</title>
+    <meta name="description" content="Portfolio of Bayu Nur Angga - Web Developer specializing in Laravel, PHP, and Machine Learning.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        indigo: { 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5' }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="#home" class="text-2xl font-serif font-bold gradient-text">Bayu<span class="text-white">.</span></a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-sm font-medium text-slate-300 hover:text-indigo-400 transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-indigo-500 after:transition-all hover:after:w-full">Beranda</a>
+                    <a href="#about" class="nav-link text-sm font-medium text-slate-300 hover:text-indigo-400 transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-indigo-500 after:transition-all hover:after:w-full">Tentang</a>
+                    <a href="#portfolio" class="nav-link text-sm font-medium text-slate-300 hover:text-indigo-400 transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-indigo-500 after:transition-all hover:after:w-full">Portfolio</a>
+                    <a href="#services" class="nav-link text-sm font-medium text-slate-300 hover:text-indigo-400 transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-indigo-500 after:transition-all hover:after:w-full">Layanan</a>
+                    <a href="#testimonials" class="nav-link text-sm font-medium text-slate-300 hover:text-indigo-400 transition-colors relative after:content-[''] after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-0.5 after:bg-indigo-500 after:transition-all hover:after:w-full">Testimoni</a>
+                    <a href="#contact" class="px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium rounded-full transition-all hover:shadow-lg hover:shadow-indigo-500/25">Hubungi Saya</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white transition-colors">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="mobile-menu fixed inset-y-0 right-0 w-72 bg-slate-900/95 backdrop-blur-xl z-50 border-l border-slate-800">
+        <div class="p-6">
+            <button id="close-menu" class="absolute top-6 right-6 text-slate-400 hover:text-white"><i class="fas fa-times text-2xl"></i></button>
+            <div class="mt-16 space-y-6">
+                <a href="#home" class="mobile-link block text-lg font-medium text-slate-300 hover:text-indigo-400 transition-colors">Beranda</a>
+                <a href="#about" class="mobile-link block text-lg font-medium text-slate-300 hover:text-indigo-400 transition-colors">Tentang</a>
+                <a href="#portfolio" class="mobile-link block text-lg font-medium text-slate-300 hover:text-indigo-400 transition-colors">Portfolio</a>
+                <a href="#services" class="mobile-link block text-lg font-medium text-slate-300 hover:text-indigo-400 transition-colors">Layanan</a>
+                <a href="#testimonials" class="mobile-link block text-lg font-medium text-slate-300 hover:text-indigo-400 transition-colors">Testimoni</a>
+                <a href="#contact" class="mobile-link block text-lg font-medium text-slate-300 hover:text-indigo-400 transition-colors">Kontak</a>
+            </div>
+        </div>
+    </div>
+    <div id="menu-overlay" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 hidden opacity-0 transition-opacity"></div>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden bg-grid">
+        <div class="glow-orb top-20 left-10"></div>
+        <div class="glow-orb bottom-20 right-10" style="animation-delay: -4s;"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-sm font-medium mb-6">
+                        <span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse"></span>
+                        Tersedia untuk proyek baru
+                    </div>
+                    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-serif font-bold leading-tight mb-6">
+                        Bayu <br><span class="gradient-text">Nur Angga</span>
+                    </h1>
+                    <p class="text-xl text-slate-400 mb-8 max-w-lg"><span id="typing-text" class="typing-cursor"></span></p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#portfolio" class="group px-8 py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-full transition-all hover:shadow-xl hover:shadow-indigo-500/25 flex items-center gap-2">
+                            Lihat Karya <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                        <a href="#contact" class="px-8 py-4 border border-slate-700 hover:border-indigo-500 text-slate-300 hover:text-white font-medium rounded-full transition-all">Hubungi Saya</a>
+                    </div>
+                    <div class="mt-12 flex items-center gap-6">
+                        <a href="https://github.com/angganurbayu" target="_blank" class="text-slate-400 hover:text-indigo-400 transition-colors text-2xl"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/bayunurangga/" target="_blank" class="text-slate-400 hover:text-indigo-400 transition-colors text-2xl"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-indigo-400 transition-colors text-2xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-slate-400 hover:text-indigo-400 transition-colors text-2xl"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="relative" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="relative w-80 h-80 mx-auto lg:w-96 lg:h-96">
+                        <div class="absolute inset-0 rounded-full bg-gradient-to-br from-indigo-500 to-purple-600 opacity-20 blur-3xl"></div>
+                        <div class="relative w-full h-full rounded-full overflow-hidden border-2 border-indigo-500/30 shadow-2xl shadow-indigo-500/20">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=800&fit=crop&crop=face" alt="Bayu Nur Angga" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -top-4 -right-4 glass-card px-4 py-2 rounded-xl" data-aos="zoom-in" data-aos-delay="600">
+                            <div class="flex items-center gap-2"><i class="fab fa-laravel text-red-500 text-xl"></i><span class="text-sm font-medium">Laravel</span></div>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 glass-card px-4 py-2 rounded-xl" data-aos="zoom-in" data-aos-delay="800">
+                            <div class="flex items-center gap-2"><i class="fab fa-python text-yellow-400 text-xl"></i><span class="text-sm font-medium">Python</span></div>
+                        </div>
+                        <div class="absolute top-1/2 -right-8 glass-card px-4 py-2 rounded-xl" data-aos="zoom-in" data-aos-delay="1000">
+                            <div class="flex items-center gap-2"><i class="fab fa-php text-indigo-400 text-xl"></i><span class="text-sm font-medium">PHP</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-slate-500 hover:text-indigo-400 transition-colors"><i class="fas fa-chevron-down text-2xl"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-indigo-400 text-sm font-semibold tracking-wider uppercase">Tentang Saya</span>
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold mt-4">Siapa Saya?</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl opacity-20 blur-xl"></div>
+                        <div class="relative glass-card rounded-2xl p-8">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&h=600&fit=crop" alt="Coding Workspace" class="w-full rounded-xl mb-6">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 rounded-full bg-indigo-500/20 flex items-center justify-center"><i class="fas fa-code text-indigo-400"></i></div>
+                                <div><p class="font-semibold">5+ Tahun</p><p class="text-sm text-slate-400">Pengalaman Coding</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-3xl font-serif font-bold mb-6">Web Developer & Machine Learning Enthusiast</h3>
+                    <p class="text-slate-400 leading-relaxed mb-6">Halo! Saya Bayu Nur Angga, seorang Web Developer yang berfokus pada pengembangan aplikasi web modern menggunakan Laravel dan PHP. Saya juga memiliki ketertarikan mendalam pada Machine Learning dan Data Science, yang mendorong saya untuk terus belajar dan mengembangkan solusi berbasis AI.</p>
+                    <p class="text-slate-400 leading-relaxed mb-8">Dengan pengalaman dalam membangun berbagai proyek mulai dari sistem manajemen inventori hingga platform blog, saya berkomitmen untuk menghadirkan kode yang bersih, efisien, dan scalable. Setiap proyek adalah kesempatan untuk berkembang dan memberikan nilai terbaik.</p>
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-medium text-sm">Laravel / PHP</span><span class="text-indigo-400 text-sm">90%</span></div>
+                            <div class="h-2 bg-slate-800 rounded-full overflow-hidden"><div class="progress-bar h-full bg-gradient-to-r from-indigo-500 to-indigo-400 rounded-full" data-width="90%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-medium text-sm">Python / Machine Learning</span><span class="text-indigo-400 text-sm">85%</span></div>
+                            <div class="h-2 bg-slate-800 rounded-full overflow-hidden"><div class="progress-bar h-full bg-gradient-to-r from-indigo-500 to-indigo-400 rounded-full" data-width="85%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-medium text-sm">JavaScript / Frontend</span><span class="text-indigo-400 text-sm">80%</span></div>
+                            <div class="h-2 bg-slate-800 rounded-full overflow-hidden"><div class="progress-bar h-full bg-gradient-to-r from-indigo-500 to-indigo-400 rounded-full" data-width="80%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between mb-2"><span class="font-medium text-sm">Database / MySQL</span><span class="text-indigo-400 text-sm">85%</span></div>
+                            <div class="h-2 bg-slate-800 rounded-full overflow-hidden"><div class="progress-bar h-full bg-gradient-to-r from-indigo-500 to-indigo-400 rounded-full" data-width="85%"></div></div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <a href="#" class="inline-flex items-center gap-2 px-6 py-3 border border-indigo-500 text-indigo-400 hover:bg-indigo-500 hover:text-white font-medium rounded-full transition-all"><i class="fas fa-download"></i> Download CV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-24 relative bg-slate-900/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-indigo-400 text-sm font-semibold tracking-wider uppercase">Portfolio</span>
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold mt-4">Karya Terbaru</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-3 mb-12" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active px-6 py-2 rounded-full border border-slate-700 text-sm font-medium transition-all hover:border-indigo-500" data-filter="all">Semua</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-slate-700 text-sm font-medium transition-all hover:border-indigo-500" data-filter="web">Web App</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-slate-700 text-sm font-medium transition-all hover:border-indigo-500" data-filter="ml">Machine Learning</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-slate-700 text-sm font-medium transition-all hover:border-indigo-500" data-filter="blog">Blog</button>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                <div class="portfolio-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="web" data-aos="fade-up" data-aos-delay="0">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=450&fit=crop" alt="Laravel Blog" class="portfolio-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all"><span class="px-3 py-1 bg-indigo-500/80 backdrop-blur-sm text-white text-xs rounded-full">Web App</span></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">Laravel 11 Blog</h3>
+                        <p class="text-slate-400 text-sm mb-4">Platform blog modern dengan sistem autentikasi, CRUD artikel, dan dashboard admin menggunakan Laravel 11.</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-500"><i class="fab fa-laravel text-red-500"></i><i class="fab fa-php text-indigo-400"></i><i class="fab fa-bootstrap text-purple-500"></i></div>
+                    </div>
+                </div>
+                <div class="portfolio-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=450&fit=crop" alt="Inventory System" class="portfolio-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all"><span class="px-3 py-1 bg-indigo-500/80 backdrop-blur-sm text-white text-xs rounded-full">Web App</span></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">Inventory Management</h3>
+                        <p class="text-slate-400 text-sm mb-4">Sistem manajemen inventori dengan fitur tracking stok, laporan otomatis, dan manajemen supplier.</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-500"><i class="fab fa-laravel text-red-500"></i><i class="fas fa-database text-yellow-500"></i><i class="fab fa-js text-yellow-400"></i></div>
+                    </div>
+                </div>
+                <div class="portfolio-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="ml" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=450&fit=crop" alt="Machine Learning" class="portfolio-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all"><span class="px-3 py-1 bg-purple-500/80 backdrop-blur-sm text-white text-xs rounded-full">Machine Learning</span></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">ML Classification Model</h3>
+                        <p class="text-slate-400 text-sm mb-4">Model klasifikasi data menggunakan Python, Scikit-learn, dan Jupyter Notebook untuk analisis prediktif.</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-500"><i class="fab fa-python text-yellow-400"></i><i class="fas fa-brain text-pink-500"></i><i class="fas fa-chart-line text-green-500"></i></div>
+                    </div>
+                </div>
+                <div class="portfolio-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="web" data-aos="fade-up" data-aos-delay="0">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=800&h=450&fit=crop" alt="Order Menu" class="portfolio-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all"><span class="px-3 py-1 bg-indigo-500/80 backdrop-blur-sm text-white text-xs rounded-full">Web App</span></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">Order Menu System</h3>
+                        <p class="text-slate-400 text-sm mb-4">Aplikasi pemesanan menu digital dengan interface responsif dan sistem manajemen pesanan real-time.</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-500"><i class="fab fa-html5 text-orange-500"></i><i class="fab fa-css3-alt text-blue-500"></i><i class="fab fa-js text-yellow-400"></i></div>
+                    </div>
+                </div>
+                <div class="portfolio-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="ml" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=800&h=450&fit=crop" alt="Data Analysis" class="portfolio-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all"><span class="px-3 py-1 bg-purple-500/80 backdrop-blur-sm text-white text-xs rounded-full">Machine Learning</span></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">Data Analysis Dashboard</h3>
+                        <p class="text-slate-400 text-sm mb-4">Dashboard analisis data interaktif dengan visualisasi chart dan laporan otomatis menggunakan Python.</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-500"><i class="fab fa-python text-yellow-400"></i><i class="fas fa-chart-pie text-indigo-400"></i><i class="fas fa-table text-green-500"></i></div>
+                    </div>
+                </div>
+                <div class="portfolio-card glass-card rounded-2xl overflow-hidden group cursor-pointer" data-category="blog" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden aspect-video">
+                        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=800&h=450&fit=crop" alt="Personal Blog" class="portfolio-img w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all"><span class="px-3 py-1 bg-green-500/80 backdrop-blur-sm text-white text-xs rounded-full">Blog</span></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 group-hover:text-indigo-400 transition-colors">Personal Tech Blog</h3>
+                        <p class="text-slate-400 text-sm mb-4">Blog pribadi berisi tutorial programming, tips teknologi, dan sharing pengalaman di dunia development.</p>
+                        <div class="flex items-center gap-2 text-sm text-slate-500"><i class="fab fa-markdown text-white"></i><i class="fab fa-git-alt text-orange-500"></i><i class="fas fa-pen text-indigo-400"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox fixed inset-0 z-50 flex items-center justify-center bg-black/90 backdrop-blur-sm p-4">
+        <button id="lightbox-close" class="absolute top-6 right-6 text-white hover:text-indigo-400 transition-colors z-10"><i class="fas fa-times text-3xl"></i></button>
+        <div class="max-w-4xl w-full">
+            <img id="lightbox-img" src="" alt="" class="w-full rounded-2xl shadow-2xl">
+            <div id="lightbox-caption" class="mt-4 text-center text-white"></div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-indigo-400 text-sm font-semibold tracking-wider uppercase">Layanan</span>
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold mt-4">Apa yang Bisa Saya Bantu?</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card rounded-2xl p-8 text-center group" data-aos="fade-up" data-aos-delay="0">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-indigo-500/10 flex items-center justify-center group-hover:bg-indigo-500/20 transition-colors">
+                        <i class="fas fa-laptop-code text-3xl text-indigo-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Web Development</h3>
+                    <p class="text-slate-400 leading-relaxed">Membangun aplikasi web modern dan responsif menggunakan Laravel, PHP, dan teknologi terkini dengan kode yang bersih dan terstruktur.</p>
+                    <ul class="mt-6 space-y-2 text-sm text-slate-400">
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-indigo-400 text-xs"></i>Laravel & PHP</li>
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-indigo-400 text-xs"></i>RESTful API</li>
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-indigo-400 text-xs"></i>Database Design</li>
+                    </ul>
+                </div>
+                <div class="glass-card rounded-2xl p-8 text-center group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-purple-500/10 flex items-center justify-center group-hover:bg-purple-500/20 transition-colors">
+                        <i class="fas fa-brain text-3xl text-purple-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Machine Learning</h3>
+                    <p class="text-slate-400 leading-relaxed">Mengembangkan model machine learning untuk klasifikasi, prediksi, dan analisis data menggunakan Python dan library modern.</p>
+                    <ul class="mt-6 space-y-2 text-sm text-slate-400">
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-purple-400 text-xs"></i>Data Preprocessing</li>
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-purple-400 text-xs"></i>Model Training</li>
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-purple-400 text-xs"></i>Visualization</li>
+                    </ul>
+                </div>
+                <div class="glass-card rounded-2xl p-8 text-center group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-pink-500/10 flex items-center justify-center group-hover:bg-pink-500/20 transition-colors">
+                        <i class="fas fa-mobile-alt text-3xl text-pink-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Responsive Design</h3>
+                    <p class="text-slate-400 leading-relaxed">Memastikan website Anda terlihat sempurna di semua perangkat dengan desain responsif dan pengalaman pengguna yang optimal.</p>
+                    <ul class="mt-6 space-y-2 text-sm text-slate-400">
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-pink-400 text-xs"></i>Mobile First</li>
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-pink-400 text-xs"></i>Cross-browser</li>
+                        <li class="flex items-center justify-center gap-2"><i class="fas fa-check text-pink-400 text-xs"></i>Performance Opt.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 relative bg-slate-900/50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-indigo-400 text-sm font-semibold tracking-wider uppercase">Testimoni</span>
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold mt-4">Apa Kata Klien?</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+            <div class="relative max-w-4xl mx-auto" data-aos="fade-up">
+                <div class="overflow-hidden">
+                    <div id="testimonial-track" class="testimonial-track flex">
+                        <div class="w-full flex-shrink-0 px-4">
+                            <div class="glass-card rounded-2xl p-8 text-center">
+                                <div class="w-20 h-20 mx-auto mb-6 rounded-full overflow-hidden border-2 border-indigo-500/30">
+                                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop&crop=face" alt="Client" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex justify-center gap-1 mb-4">
+                                    <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+                                </div>
+                                <p class="text-slate-300 italic mb-6 text-lg leading-relaxed">"Bayu sangat profesional dalam mengerjakan proyek website kami. Hasilnya melebihi ekspektasi dengan kode yang rapi dan dokumentasi yang lengkap. Sangat direkomendasikan!"</p>
+                                <h4 class="font-bold text-white">Ahmad Rizki</h4>
+                                <p class="text-indigo-400 text-sm">CEO, TechStart Indonesia</p>
+                            </div>
+                        </div>
+                        <div class="w-full flex-shrink-0 px-4">
+                            <div class="glass-card rounded-2xl p-8 text-center">
+                                <div class="w-20 h-20 mx-auto mb-6 rounded-full overflow-hidden border-2 border-indigo-500/30">
+                                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&h=200&fit=crop&crop=face" alt="Client" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex justify-center gap-1 mb-4">
+                                    <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+                                </div>
+                                <p class="text-slate-300 italic mb-6 text-lg leading-relaxed">"Sistem inventory yang dibangun Bayu sangat membantu operasional bisnis kami. Interface yang intuitif dan fitur yang lengkap membuat manajemen stok jadi jauh lebih mudah."</p>
+                                <h4 class="font-bold text-white">Siti Nurhaliza</h4>
+                                <p class="text-indigo-400 text-sm">Operations Manager, PT Maju Jaya</p>
+                            </div>
+                        </div>
+                        <div class="w-full flex-shrink-0 px-4">
+                            <div class="glass-card rounded-2xl p-8 text-center">
+                                <div class="w-20 h-20 mx-auto mb-6 rounded-full overflow-hidden border-2 border-indigo-500/30">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face" alt="Client" class="w-full h-full object-cover">
+                                </div>
+                                <div class="flex justify-center gap-1 mb-4">
+                                    <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+                                </div>
+                                <p class="text-slate-300 italic mb-6 text-lg leading-relaxed">"Model machine learning yang dikembangkan Bayu memiliki akurasi yang sangat tinggi. Proses pengerjaannya cepat dan komunikasinya sangat baik. Partner yang ideal!"</p>
+                                <h4 class="font-bold text-white">Budi Santoso</h4>
+                                <p class="text-indigo-400 text-sm">Data Scientist, AI Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex justify-center gap-3 mt-8">
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-indigo-500 transition-all" data-index="0"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-slate-700 hover:bg-indigo-400 transition-all" data-index="1"></button>
+                    <button class="testimonial-dot w-3 h-3 rounded-full bg-slate-700 hover:bg-indigo-400 transition-all" data-index="2"></button>
+                </div>
+                <button id="prev-testimonial" class="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 w-12 h-12 rounded-full glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-500/20 transition-all"><i class="fas fa-chevron-left"></i></button>
+                <button id="next-testimonial" class="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 w-12 h-12 rounded-full glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-500/20 transition-all"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span class="text-indigo-400 text-sm font-semibold tracking-wider uppercase">Kontak</span>
+                <h2 class="text-4xl sm:text-5xl font-serif font-bold mt-4">Mari Berkolaborasi</h2>
+                <div class="w-20 h-1 bg-indigo-500 mx-auto mt-6 rounded-full"></div>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div data-aos="fade-right">
+                    <h3 class="text-2xl font-bold mb-6">Mari Diskusikan Proyek Anda</h3>
+                    <p class="text-slate-400 mb-8 leading-relaxed">Punya ide proyek atau butuh bantuan teknis? Saya siap membantu mewujudkan visi digital Anda. Jangan ragu untuk menghubungi saya melalui form atau kontak di bawah ini.</p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center flex-shrink-0"><i class="fas fa-envelope text-indigo-400"></i></div>
+                            <div><h4 class="font-semibold mb-1">Email</h4><p class="text-slate-400">bayunurangga@email.com</p></div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center flex-shrink-0"><i class="fas fa-map-marker-alt text-indigo-400"></i></div>
+                            <div><h4 class="font-semibold mb-1">Lokasi</h4><p class="text-slate-400">Indonesia</p></div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-indigo-500/10 flex items-center justify-center flex-shrink-0"><i class="fab fa-github text-indigo-400"></i></div>
+                            <div><h4 class="font-semibold mb-1">GitHub</h4><a href="https://github.com/angganurbayu" target="_blank" class="text-indigo-400 hover:text-indigo-300 transition-colors">github.com/angganurbayu</a></div>
+                        </div>
+                    </div>
+                    <div class="mt-10">
+                        <h4 class="font-semibold mb-4">Ikuti Saya</h4>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/angganurbayu" target="_blank" class="w-12 h-12 rounded-xl glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-500/20 transition-all"><i class="fab fa-github text-xl"></i></a>
+                            <a href="https://www.linkedin.com/in/bayunurangga/" target="_blank" class="w-12 h-12 rounded-xl glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-500/20 transition-all"><i class="fab fa-linkedin text-xl"></i></a>
+                            <a href="#" class="w-12 h-12 rounded-xl glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-500/20 transition-all"><i class="fab fa-twitter text-xl"></i></a>
+                            <a href="#" class="w-12 h-12 rounded-xl glass flex items-center justify-center text-slate-400 hover:text-white hover:bg-indigo-500/20 transition-all"><i class="fab fa-instagram text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <form id="contact-form" class="glass-card rounded-2xl p-8">
+                        <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Nama</label>
+                                <input type="text" id="name" class="form-input w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" placeholder="Nama Anda">
+                                <p class="error-msg text-red-400 text-xs mt-1 hidden">Nama wajib diisi</p>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Email</label>
+                                <input type="email" id="email" class="form-input w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" placeholder="email@anda.com">
+                                <p class="error-msg text-red-400 text-xs mt-1 hidden">Email tidak valid</p>
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium mb-2">Subjek</label>
+                            <input type="text" id="subject" class="form-input w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" placeholder="Subjek pesan">
+                            <p class="error-msg text-red-400 text-xs mt-1 hidden">Subjek wajib diisi</p>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium mb-2">Pesan</label>
+                            <textarea id="message" rows="5" class="form-input w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500 resize-none" placeholder="Tulis pesan Anda di sini..."></textarea>
+                            <p class="error-msg text-red-400 text-xs mt-1 hidden">Pesan wajib diisi</p>
+                        </div>
+                        <button type="submit" id="submit-btn" class="w-full py-4 bg-indigo-600 hover:bg-indigo-700 text-white font-medium rounded-xl transition-all hover:shadow-lg hover:shadow-indigo-500/25 flex items-center justify-center gap-2">
+                            <span>Kirim Pesan</span><i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div id="success-msg" class="hidden mt-4 p-4 bg-green-500/10 border border-green-500/20 rounded-xl text-green-400 text-center">
+                            <i class="fas fa-check-circle mr-2"></i>Pesan berhasil dikirim! Saya akan segera menghubungi Anda.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="md:col-span-2">
+                    <a href="#home" class="text-2xl font-serif font-bold gradient-text">Bayu<span class="text-white">.</span></a>
+                    <p class="text-slate-400 mt-4 max-w-sm">Web Developer & Machine Learning Enthusiast yang berdedikasi untuk menciptakan solusi digital yang inovatif dan berdampak.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Beranda</a></li>
+                        <li><a href="#about" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Tentang</a></li>
+                        <li><a href="#portfolio" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Portfolio</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Layanan</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Layanan</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Web Development</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Machine Learning</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Responsive Design</a></li>
+                        <li><a href="#contact" class="text-slate-400 hover:text-indigo-400 transition-colors text-sm">Konsultasi</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-slate-500 text-sm">&copy; 2024 Bayu Nur Angga. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <a href="https://github.com/angganurbayu" target="_blank" class="text-slate-500 hover:text-indigo-400 transition-colors"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/bayunurangga/" target="_blank" class="text-slate-500 hover:text-indigo-400 transition-colors"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="text-slate-500 hover:text-indigo-400 transition-colors"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 rounded-full bg-indigo-600 text-white shadow-lg shadow-indigo-500/25 opacity-0 invisible transition-all duration-300 hover:bg-indigo-700 z-40 flex items-center justify-center">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
